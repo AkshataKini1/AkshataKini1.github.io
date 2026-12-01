@@ -246,6 +246,8 @@ h1 em {
   object-fit: cover;
   object-position: center top;
   display: block;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 .headshot-fallback {
@@ -1164,9 +1166,9 @@ footer {
             <a class="link" href="mailto:akshata2434@gmail.com">Get in touch ↗</a>
           </div>
         </div>
-
+ 
         <div class="hero-headshot" aria-label="Akshata Kini portrait">
-          <img id="headshotImg" src="headshot.jpg" alt="Akshata Kini">
+          <img id="headshotImg" src="headshot.jpg" alt="Akshata Kini" oncontextmenu="return false;" draggable="false">
           <div class="headshot-fallback" id="headshotFallback">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="12" cy="8" r="4"></circle>
@@ -1174,8 +1176,8 @@ footer {
             </svg>
             <span>Akshata Kini</span>
             <small>Add <code>headshot.jpg</code> in this folder or paste your photo URL into <code>#headshotImg</code>.</small>
-          </div>
-        </div>
+         </div>
+       </div>
       </div>
     </div>
 
