@@ -9,4 +9,4 @@ A single-page static site built with HTML, CSS and a small amount of JavaScript.
 
 ### **What’s on it**
 
-Featured work, experience, other projects, tech stack, how I work, articles and upcoming projects.
+Featured work, experience, other projects, tech stack, how I work and articles.
